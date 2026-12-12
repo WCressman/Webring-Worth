@@ -1,0 +1,10 @@
+* pull all the names of users from a webring
+* individually look up their linkedin or work experience on their personal website
+* match each role / job to a salary
+* based on age, project networth
+
+potential issues:
+* ppl with identical names
+* people who don't have a linkedin, or inconsistency between site and linkedin career path
+* can you really estimate someone's networth based on just the jobs they hold? people can be frugal or impulsive in their spending
+* alternative sources of income (family wealth, personal projects)
